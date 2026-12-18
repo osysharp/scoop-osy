@@ -1,15 +1,15 @@
 {
-    "version": "0.30.1",
+    "version": "0.30.2",
     "description": "Osy# local runtime and CLI (osy + osyrin) — build and test Osy# apps locally, no account.",
     "homepage": "https://osysharp.com",
     "license": {
         "identifier": "Proprietary",
-        "url": "https://github.com/osysharp/cli/releases/download/v0.30.1/LICENSE.txt"
+        "url": "https://github.com/osysharp/cli/releases/download/v0.30.2/LICENSE.txt"
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/osysharp/cli/releases/download/v0.30.1/osy-windows-x64.zip",
-            "hash": "8a576351d43512bbe50c50b371bfdb088c79c9c3010986abdcedbd05b2fc9c7a"
+            "url": "https://github.com/osysharp/cli/releases/download/v0.30.2/osy-windows-x64.zip",
+            "hash": "eb542f51f173faa060039bbcf2f6cc18b7be98f388be1761e93fa1158c12cfc0"
         }
     },
     "bin": [
